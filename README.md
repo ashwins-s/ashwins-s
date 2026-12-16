@@ -1,13 +1,18 @@
 
 <div align="center">
 
+<img src="waving-boy.gif" width="180" alt="Boy waving hello"/>
+
 # 👋 Hi, I'm Ashwin S
 
 ### ⚡ Code | 📊 Analyze | 🛠️ Build | 🚀 Innovate
 
-**Aspiring Data Engineer | Software Developer**
+**Aspiring Data Engineer | Data Analyst | Software Developer**
 
 *Turning Data into Insights and Ideas into Solutions.*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ashwinshivashankar/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/ashwins-s)
 
 </div>
 
@@ -15,67 +20,109 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Final-Year Computer Science and Technology Student
-- 💡 Passionate about Data Engineering, Data Science and Software Development
-- 🌱 Exploring modern data technologies and AI-powered solutions
-- 🚀 Interested in building scalable data pipelines and intelligent applications
-- 🎯 Focused on continuous learning and real-world problem solving
+- 🎓 Final-Year Computer Science and Technology Student.
+- 💡 Passionate about Data Engineering, Data Analytics and Software Development.
+- 📊 Interested in transforming raw data into meaningful business insights.
+- 🚀 Exploring AI, Machine Learning and modern data technologies.
+- 🔧 Interested in building scalable data pipelines and intelligent applications.
+- 🌱 Continuously learning and improving my technical skills.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### 💻 Programming & Query Languages
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-</p>
+### 💻 Programming Languages
+- Python
+- SQL
+- C
 
 ### 📊 Data Analytics & Visualization
-
-<p>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-</p>
-
-### 🤖 Data Science & AI
-
-<p>
-<img src="https://img.shields.io/badge/Data_Science-306998?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge"/>
-</p>
+- Power BI
+- Microsoft Excel
+- Data Analysis
+- Data Visualization
+- Power Query
+- DAX
 
 ### ☁️ Data Engineering & Cloud
+- Azure Data Fundamentals
+- Azure Databricks
+- PySpark
+- Data Processing
+- ETL Concepts
+- Data Pipelines
 
-<p>
-<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-</p>
+### 🤖 AI & Data Science
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Predictive Analytics
+- Customer Segmentation
+
+### 🗄️ Database & Tools
+- MySQL
+- SQL
+- Git
+- GitHub
+- VS Code
 
 ---
 
-## 🚀 Featured Projects
+## 🏆 Certifications & Achievements
 
-- ⚡ Smart EV Fleet Intelligence and Predictive Maintenance Platform
-- 🔋 AI-Powered E-Waste Battery Detection and Classification
-- 🛒 Intelligent E-Commerce Customer Analytics Platform
-- 📈 Sales & Revenue Analytics Dashboard
+- ☁️ Microsoft Azure Data Fundamentals
+- 🤖 Microsoft Azure AI Fundamentals
+- 🔷 Azure Databricks Fundamentals
+- 🥈 NPTEL Cloud Computing – Elite Silver Ranking
 
 ---
 
-## 📈 GitHub Statistics
+## 🚀 Projects
 
-<div align="center">
+### 1. ⚡ Smart EV Fleet Intelligence and Predictive Maintenance Platform
+- Developed an intelligent EV monitoring and predictive maintenance platform.
+- Focuses on battery health monitoring, telemetry analysis and maintenance prediction.
+- Technologies: Python, FastAPI, MySQL, Machine Learning.
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ashwins-s&show_icons=true&theme=tokyonight&hide_border=true"/>
+### 2. 🛒 Intelligent E-Commerce Customer Analytics Platform
+- Customer analytics platform for understanding customer behaviour.
+- Includes RFM analysis, customer segmentation and recommendation techniques.
+- Technologies: Python, Machine Learning, MERN Stack.
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashwins-s&layout=compact&theme=tokyonight&hide_border=true"/>
+### 3. 🌐 AI-Based Polyglot Dictionary
+- Developed a multilingual dictionary application.
+- Focuses on multilingual word understanding and language accessibility.
+- Technology: Python.
 
-</div>
+### 4. 📈 Sales Analysis Dashboard
+- Analyzed sales data to identify revenue trends and business performance.
+- Created meaningful insights through data visualization.
+- Technologies: Power BI, Excel, SQL.
+
+### 5. 👥 Customer Segmentation
+- Analyzed customer data to identify different customer groups.
+- Applied analytical techniques to understand customer behaviour.
+- Technologies: Python, Data Analytics, Machine Learning.
+
+---
+
+## 💼 Internship Experience
+
+### Data Analytics Intern – Thiranex
+- Worked on data cleaning, analysis and reporting.
+- Developed Sales & Revenue Dashboard.
+- Performed Customer Segmentation and Predictive Analytics.
+- Worked on reporting automation.
+
+---
+
+## 📜 Learning & Professional Development
+
+- Practicing Python programming and SQL problem-solving.
+- Exploring Azure Data Engineering technologies.
+- Learning Power BI dashboards and business intelligence.
+- Exploring AI and Machine Learning applications.
+- Improving problem-solving and software development skills.
 
 ---
 
@@ -83,13 +130,11 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
+📧 **Email:** ashwinsshivashankar@gmail.com
 
-<a href="https://github.com/ashwins-s">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
-</a>
+💼 **LinkedIn:** [Ashwin Shivashankar](https://www.linkedin.com/in/ashwinshivashankar/)
+
+🐙 **GitHub:** [ashwins-s](https://github.com/ashwins-s)
 
 </div>
 
@@ -97,8 +142,8 @@
 
 <div align="center">
 
-### 💡 Code. Analyze. Build. Innovate.
+### ⚡ Code. Analyze. Build. Innovate.
 
-**🚀 Always Learning | Always Building | Always Growing**
+*Building a future through Data, Technology and Innovation.*
 
 </div>
